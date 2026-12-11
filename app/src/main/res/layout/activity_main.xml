@@ -2,75 +2,101 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fillViewport="true">
+    android:background="#E3F2FD"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="center"
         android:orientation="vertical"
         android:padding="24dp">
 
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="BMI Calculator"
-            android:textSize="28sp"
+            android:gravity="center"
+            android:text="Calculate Your BMI"
+            android:textColor="#0D47A1"
+            android:textSize="32sp"
             android:textStyle="bold" />
 
         <RadioGroup
             android:id="@+id/unitGroup"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
             android:orientation="horizontal">
 
             <RadioButton
                 android:id="@+id/rbImperial"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:buttonTint="#1565C0"
                 android:checked="true"
-                android:text="Imperial (ft, lb)" />
+                android:text="Imperial (ft, lb)"
+                android:textColor="#0D47A1" />
 
             <RadioButton
                 android:id="@+id/rbMetric"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
-                android:text="Metric (cm, kg)" />
+                android:buttonTint="#1565C0"
+                android:text="Metric (cm, kg)"
+                android:textColor="#0D47A1" />
         </RadioGroup>
 
         <LinearLayout
             android:id="@+id/imperialFields"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_horizontal"
             android:orientation="vertical">
 
             <EditText
                 android:id="@+id/etFeet"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:backgroundTint="#1565C0"
+                android:gravity="center|left"
                 android:hint="Feet"
-                android:inputType="numberDecimal" />
+                android:inputType="numberDecimal"
+                android:textColor="#0D47A1"
+                android:textColorHint="#64B5F6" />
 
             <EditText
                 android:id="@+id/etInches"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:backgroundTint="#1565C0"
+                android:gravity="center|left"
                 android:hint="Inches"
-                android:inputType="numberDecimal" />
+                android:inputType="numberDecimal"
+                android:textColor="#0D47A1"
+                android:textColorHint="#64B5F6" />
 
             <EditText
                 android:id="@+id/etWeightLbs"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="Weight (lb)"
-                android:inputType="numberDecimal" />
+                android:backgroundTint="#1565C0"
+                android:gravity="center|left"
+                android:hint="Weight (lbs)"
+                android:inputType="numberDecimal"
+                android:textColor="#0D47A1"
+                android:textColorHint="#64B5F6" />
         </LinearLayout>
 
         <LinearLayout
             android:id="@+id/metricFields"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_horizontal"
             android:orientation="vertical"
             android:visibility="gone">
 
@@ -78,29 +104,58 @@
                 android:id="@+id/etHeightCm"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:backgroundTint="#1565C0"
+                android:gravity="center|left"
                 android:hint="Height (cm)"
-                android:inputType="numberDecimal" />
+                android:inputType="numberDecimal"
+                android:textColor="#0D47A1"
+                android:textColorHint="#64B5F6" />
 
             <EditText
                 android:id="@+id/etWeightKg"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:backgroundTint="#1565C0"
+                android:gravity="center|left"
                 android:hint="Weight (kg)"
-                android:inputType="numberDecimal" />
+                android:inputType="numberDecimal"
+                android:textColor="#0D47A1"
+                android:textColorHint="#64B5F6" />
         </LinearLayout>
 
         <Button
             android:id="@+id/btnCalculate"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="Calculate BMI" />
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#1565C0"
+            android:text="Calculate"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#BBDEFB"
+            android:text="View History"
+            android:textColor="#0D47A1" />
 
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#BBDEFB"
+            android:text="Log Out"
+            android:textColor="#0D47A1" />
         <TextView
             android:id="@+id/tvResult"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:textSize="20sp" />
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:textColor="#0D47A1"
+            android:textSize="20sp"
+            android:textStyle="bold" />
     </LinearLayout>
 </ScrollView>
